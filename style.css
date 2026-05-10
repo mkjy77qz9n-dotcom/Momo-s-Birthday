@@ -1,0 +1,157 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle at top, #183c72, #08111f 60%);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* HIDDEN */
+.is-hidden {
+  display: none;
+}
+
+/* LOGIN SCREEN */
+.gate-screen {
+
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: radial-gradient(
+    circle at top,
+    #1a3b6f,
+    #2c2a3a,
+    #0b0f1f
+  );
+}
+}
+
+/* FORM */
+.gate-form {
+  position: relative;
+  z-index: 10000;
+
+  width: 100%;
+  max-width: 430px;
+
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(14px);
+
+  padding: 40px 35px;
+  border-radius: 28px;
+
+  text-align: center;
+}
+
+.gate-form label {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.gate-form input {
+  width: 100%;
+  padding: 15px;
+
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.2);
+
+  background: rgba(255,255,255,0.06);
+  color: white;
+
+  outline: none;
+}
+
+.gate-form button {
+  width: 100%;
+  margin-top: 15px;
+
+  padding: 15px;
+  border: none;
+
+  border-radius: 14px;
+  background: #033182;
+  color: white;
+
+  cursor: pointer;
+}
+
+/* ERROR */
+.gate-error {
+  margin-top: 10px;
+  color: #ff7a7a;
+}
+
+/* BIRTHDAY SCENE */
+.birthday-scene {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD */
+.message-frame {
+  background: rgba(255,255,255,0.08);
+  padding: 60px 40px;
+  border-radius: 30px;
+
+  text-align: center;
+}
+
+/* TEXT */
+.letter-title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.birthday-letter p {
+  margin-bottom: 15px;
+  line-height: 1.7;
+}
+
+.letter-signoff {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+/* SPARKLES (IMPORTANT FIX) */
+.sparkles {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.sparkles span {
+  position: absolute;
+  left: var(--x);
+  bottom: -20px;
+
+  width: var(--size);
+  height: var(--size);
+
+  border-radius: 50%;
+  background: rgba(120,190,255,0.8);
+
+  animation: rise 7s linear infinite;
+  animation-delay: var(--delay);
+}
+
+@keyframes rise {
+  0% { transform: translateY(0); opacity: 0; }
+  10% { opacity: 1; }
+  100% { transform: translateY(-110vh); opacity: 0; }
+}
